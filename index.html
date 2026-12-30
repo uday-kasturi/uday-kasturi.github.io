@@ -220,7 +220,7 @@ footer p { max-width: 44rem; margin: 0 auto; padding: 1.25rem 1.25rem 3rem; bord
 
 <header class="hero">
   <h1>Uday Aditya Kasturi</h1>
-  <p class="intro">I'm a security engineer finishing an M.Eng. in Cybersecurity Engineering at the University of Maryland, graduating May 2027. I've worked in a SOC, red-teamed production systems, and now spend most of my time building tools that find problems and checking that what they report is true.</p>
+  <p class="intro">I'm a security engineer finishing an M.Eng. in Cybersecurity Engineering at the University of Maryland, graduating May 2027. I've worked in a SOC and red-teamed production systems. Most of my work now is breaking AI systems. I've jailbroken frontier models, red-teamed a live frontier-model deployment in a paid engagement, and build tools that find failures and check that what they report is true.</p>
   <ul class="links">
     <li><a href="mailto:kasturiuday2@gmail.com">kasturiuday2@gmail.com</a></li>
     <li><a href="https://github.com/uday-kasturi">GitHub</a></li>
@@ -331,6 +331,12 @@ footer p { max-width: 44rem; margin: 0 auto; padding: 1.25rem 1.25rem 3rem; bord
   </article>
 
   <dl class="list">
+    <dt>Paid AI red-teaming engagement</dt>
+    <dd>For an AI red-teaming firm I can't name, I took a paid indirect prompt injection test and got an email-summarizing agent to leak a one-time passcode. They then had me red-team a real deployment built on a frontier model. The client and the model stay confidential.</dd>
+
+    <dt>Context sufficiency in LLM vulnerability detection <span class="lang">benchmark, UMD CMSC818I</span></dt>
+    <dd>I built a 20-case matched-pair C benchmark where identical visible code hides callees that decide whether a memory-safety bug exists, then scored qwen2.5-coder across four conditions and three runs. Letting the model ask for more context dropped strict accuracy to 35 to 40%, below judging directly (60%) or seeing everything (65 to 70%).</dd>
+
     <dt><a href="https://github.com/uday-kasturi/bb-beast">bb-beast</a> <span class="lang">Python</span></dt>
     <dd>A local recon and triage agent (DeepSeek R1 14B via Ollama) that drives 25 security tools through schema-validated IPC. Findings are ranked by a confidence-decay queue before the model ever sees them, and past findings are recalled through Qdrant.</dd>
 
@@ -385,6 +391,7 @@ footer p { max-width: 44rem; margin: 0 auto; padding: 1.25rem 1.25rem 3rem; bord
   <h2>Research and community</h2>
   <ul class="plain">
     <li><a href="https://ieeexplore.ieee.org/abstract/document/10527351">TinyML intrusion detection for IoT</a>, IEEE ISDFS 2024.</li>
+    <li>Member of the Maryland AI Safety Initiative (MAISI). Completed BlueDot Impact's AI Safety course.</li>
     <li>Talk at NULL Meetup, 2025.</li>
     <li>Bug bounty findings include a blind SSRF that reached the AWS instance metadata service and a stored XSS.</li>
     <li>Teaching assistant for Ethical Hacking at PES University, 92 students.</li>
